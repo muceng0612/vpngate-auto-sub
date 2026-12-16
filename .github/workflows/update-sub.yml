@@ -13,7 +13,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Generate JP/KR Mihomo YAML
-        run: python3 scripts/build_clash.py --country JP,KR --out vpngate-jp-kr.yaml
+        run: python3 scripts/build_clash.py --country JP,KR --tcp-only --out vpngate-jp-kr.yaml
 
       - name: Commit updated subscription
         run: |
